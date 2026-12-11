@@ -42,7 +42,7 @@ jobs:
           REPOSITORY_NAME: ${{ github.event.repository.name }}
           REPOSITORY_OWNER: ${{ github.repository_owner }}
           SOURCE_URL: ${{ steps.pages.outputs.base_url }}
-        run: ./scripts/update-repository.sh
+        run: bash scripts/update-repository.sh
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
